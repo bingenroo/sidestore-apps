@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.109",
+          "buildVersion": "109",
+          "date": "2026-11-29",
+          "localizedDescription": "Build Slote from the latest upstream wip for iPhone testing.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.109/Slote-0.0.109.ipa",
+          "size": 25883634,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.108",
           "buildVersion": "108",
           "date": "2026-11-27",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.100/Slote-0.0.100.ipa",
           "size": 25828074,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.99",
-          "buildVersion": "99",
-          "date": "2026-11-23",
-          "localizedDescription": "TOC: touchpad over a short TOC card scrolls the note",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.99/Slote-0.0.99.ipa",
-          "size": 25828330,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.108",
-      "versionDate": "2026-11-27",
-      "versionDescription": "Dew around the app: empty Trash, search with no results, toasts and Settings; What's new and download links in Settings; highlights no longer inflate the word count",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.108/Slote-0.0.108.ipa",
-      "size": 25883632,
+      "version": "0.0.109",
+      "versionDate": "2026-11-29",
+      "versionDescription": "Build Slote from the latest upstream wip for iPhone testing.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.109/Slote-0.0.109.ipa",
+      "size": 25883634,
       "minOSVersion": "14.0"
     }
   ],
