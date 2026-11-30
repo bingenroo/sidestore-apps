@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.110",
+          "buildVersion": "110",
+          "date": "2026-11-30",
+          "localizedDescription": "Sync safety: moves and pins reach every device; an open note no longer undoes a move, pin or delete; edits made while a PDF uploads are kept; a library of only archived or trashed notes is no longer cleared by sync; deleting a folder keeps all its notes; libraries over 1,000 notes sync fully.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.110/Slote-0.0.110.ipa",
+          "size": 25887064,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.109",
           "buildVersion": "109",
           "date": "2026-11-29",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.101/Slote-0.0.101.ipa",
           "size": 25827778,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.100",
-          "buildVersion": "100",
-          "date": "2026-11-23",
-          "localizedDescription": "Desktop: dragging the window wider, narrower, taller or shorter keeps a zoomed drawing in place.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.100/Slote-0.0.100.ipa",
-          "size": 25828074,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.109",
-      "versionDate": "2026-11-29",
-      "versionDescription": "Build Slote from the latest upstream wip for iPhone testing.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.109/Slote-0.0.109.ipa",
-      "size": 25883634,
+      "version": "0.0.110",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Sync safety: moves and pins reach every device; an open note no longer undoes a move, pin or delete; edits made while a PDF uploads are kept; a library of only archived or trashed notes is no longer cleared by sync; deleting a folder keeps all its notes; libraries over 1,000 notes sync fully.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.110/Slote-0.0.110.ipa",
+      "size": 25887064,
       "minOSVersion": "14.0"
     }
   ],
