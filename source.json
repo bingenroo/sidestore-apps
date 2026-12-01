@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.112",
+          "buildVersion": "112",
+          "date": "2026-12-01",
+          "localizedDescription": "Sync integrity: Codex review fixes (bundle path safety, device-only attachments stay local, live-row writes), folder sync reconcile, paged note pull, archived/trashed reconcile",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.112/Slote-0.0.112.ipa",
+          "size": 25903126,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.111",
           "buildVersion": "111",
           "date": "2026-11-30",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.103/Slote-0.0.103.ipa",
           "size": 25822540,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.102",
-          "buildVersion": "102",
-          "date": "2026-11-24",
-          "localizedDescription": "Faster startup sync: no full library re-download each launch",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.102/Slote-0.0.102.ipa",
-          "size": 25829322,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.111",
-      "versionDate": "2026-11-30",
-      "versionDescription": "Notes from Claude keep fenced code; an opening H1 shows once as the title",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.111/Slote-0.0.111.ipa",
-      "size": 25886761,
+      "version": "0.0.112",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Sync integrity: Codex review fixes (bundle path safety, device-only attachments stay local, live-row writes), folder sync reconcile, paged note pull, archived/trashed reconcile",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.112/Slote-0.0.112.ipa",
+      "size": 25903126,
       "minOSVersion": "14.0"
     }
   ],
