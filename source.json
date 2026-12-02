@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.117",
+          "buildVersion": "117",
+          "date": "2026-12-02",
+          "localizedDescription": "Imports: files over the size limit are refused before they are read; opened and dropped files take their file name as the title, never their folder path; Dew shows a cue while a big import runs; Windows no longer resets your default apps on every launch; two uploads of one PDF no longer overwrite each other.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.117/Slote-0.0.117.ipa",
+          "size": 25973003,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.116",
           "buildVersion": "116",
           "date": "2026-12-02",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.108/Slote-0.0.108.ipa",
           "size": 25883632,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.107",
-          "buildVersion": "107",
-          "date": "2026-11-27",
-          "localizedDescription": "Highlights: rounded per-line bands under the selection, dark-mode readable shades, highlight-first colour picker",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.107/Slote-0.0.107.ipa",
-          "size": 25873620,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.116",
+      "version": "0.0.117",
       "versionDate": "2026-12-02",
-      "versionDescription": "Sign-in and key fixes: a pasted code replaces the old one, two-step sign-in can't hang, deleting your account forgets this device's key",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.116/Slote-0.0.116.ipa",
-      "size": 25959169,
+      "versionDescription": "Imports: files over the size limit are refused before they are read; opened and dropped files take their file name as the title, never their folder path; Dew shows a cue while a big import runs; Windows no longer resets your default apps on every launch; two uploads of one PDF no longer overwrite each other.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.117/Slote-0.0.117.ipa",
+      "size": 25973003,
       "minOSVersion": "14.0"
     }
   ],
