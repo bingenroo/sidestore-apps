@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.114",
+          "buildVersion": "114",
+          "date": "2026-12-02",
+          "localizedDescription": "Tables: add, move and delete rows and columns (dot grips, Tab adds a row, right-click menu). One-tap highlight in the last colour (Ctrl/Cmd+Shift+H). Undo after a table edit puts the caret back. Search results show the matching words. Palette: theme, new folder, export. Settings fit a narrow window. Linked .md notes refuse Draw and text boxes.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.114/Slote-0.0.114.ipa",
+          "size": 25938246,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.113",
           "buildVersion": "113",
           "date": "2026-12-01",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.105/Slote-0.0.105.ipa",
           "size": 25824076,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.104",
-          "buildVersion": "104",
-          "date": "2026-11-24",
-          "localizedDescription": "Open with Slote: Windows registers .md/.pdf/.epub on launch; EPUB in file associations",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.104/Slote-0.0.104.ipa",
-          "size": 25824504,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.113",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Sync safety: no folder purge before 2FA or on an empty server list; note purge scoped to its account; safer ghost cleanup",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.113/Slote-0.0.113.ipa",
-      "size": 25904479,
+      "version": "0.0.114",
+      "versionDate": "2026-12-02",
+      "versionDescription": "Tables: add, move and delete rows and columns (dot grips, Tab adds a row, right-click menu). One-tap highlight in the last colour (Ctrl/Cmd+Shift+H). Undo after a table edit puts the caret back. Search results show the matching words. Palette: theme, new folder, export. Settings fit a narrow window. Linked .md notes refuse Draw and text boxes.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.114/Slote-0.0.114.ipa",
+      "size": 25938246,
       "minOSVersion": "14.0"
     }
   ],
