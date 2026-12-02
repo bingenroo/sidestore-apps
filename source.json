@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.115",
+          "buildVersion": "115",
+          "date": "2026-12-02",
+          "localizedDescription": "Keep notes and folders edited during sync, restore older notes from Trash, and catch up on changes missed while offline.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.115/Slote-0.0.115.ipa",
+          "size": 25953031,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.114",
           "buildVersion": "114",
           "date": "2026-12-02",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.106/Slote-0.0.106.ipa",
           "size": 25860709,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.105",
-          "buildVersion": "105",
-          "date": "2026-11-24",
-          "localizedDescription": "Sync catches up the moment you return or reconnect; notes from Claude/Codex arrive live",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.105/Slote-0.0.105.ipa",
-          "size": 25824076,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.114",
+      "version": "0.0.115",
       "versionDate": "2026-12-02",
-      "versionDescription": "Tables: add, move and delete rows and columns (dot grips, Tab adds a row, right-click menu). One-tap highlight in the last colour (Ctrl/Cmd+Shift+H). Undo after a table edit puts the caret back. Search results show the matching words. Palette: theme, new folder, export. Settings fit a narrow window. Linked .md notes refuse Draw and text boxes.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.114/Slote-0.0.114.ipa",
-      "size": 25938246,
+      "versionDescription": "Keep notes and folders edited during sync, restore older notes from Trash, and catch up on changes missed while offline.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.115/Slote-0.0.115.ipa",
+      "size": 25953031,
       "minOSVersion": "14.0"
     }
   ],
