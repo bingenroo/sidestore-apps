@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.118",
+          "buildVersion": "118",
+          "date": "2026-12-05",
+          "localizedDescription": "Phone: selecting words turns the bottom bar into the text tools (Highlight first); formatting across paragraphs keeps the selection.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.118/Slote-0.0.118.ipa",
+          "size": 26004538,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.117",
           "buildVersion": "117",
           "date": "2026-12-02",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.109/Slote-0.0.109.ipa",
           "size": 25883634,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.108",
-          "buildVersion": "108",
-          "date": "2026-11-27",
-          "localizedDescription": "Dew around the app: empty Trash, search with no results, toasts and Settings; What's new and download links in Settings; highlights no longer inflate the word count",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.108/Slote-0.0.108.ipa",
-          "size": 25883632,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.117",
-      "versionDate": "2026-12-02",
-      "versionDescription": "Imports: files over the size limit are refused before they are read; opened and dropped files take their file name as the title, never their folder path; Dew shows a cue while a big import runs; Windows no longer resets your default apps on every launch; two uploads of one PDF no longer overwrite each other.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.117/Slote-0.0.117.ipa",
-      "size": 25973003,
+      "version": "0.0.118",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Phone: selecting words turns the bottom bar into the text tools (Highlight first); formatting across paragraphs keeps the selection.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.118/Slote-0.0.118.ipa",
+      "size": 26004538,
       "minOSVersion": "14.0"
     }
   ],
