@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.119",
+          "buildVersion": "119",
+          "date": "2026-12-07",
+          "localizedDescription": "Fix rich iPhone paste, preserve linked images and diagram previews, and add editable timeline and diagram blocks for notes and MCP imports.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.119/Slote-0.0.119.ipa",
+          "size": 26033544,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.118",
           "buildVersion": "118",
           "date": "2026-12-05",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.110/Slote-0.0.110.ipa",
           "size": 25887064,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.109",
-          "buildVersion": "109",
-          "date": "2026-11-29",
-          "localizedDescription": "Build Slote from the latest upstream wip for iPhone testing.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.109/Slote-0.0.109.ipa",
-          "size": 25883634,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.118",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Phone: selecting words turns the bottom bar into the text tools (Highlight first); formatting across paragraphs keeps the selection.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.118/Slote-0.0.118.ipa",
-      "size": 26004538,
+      "version": "0.0.119",
+      "versionDate": "2026-12-07",
+      "versionDescription": "Fix rich iPhone paste, preserve linked images and diagram previews, and add editable timeline and diagram blocks for notes and MCP imports.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.119/Slote-0.0.119.ipa",
+      "size": 26033544,
       "minOSVersion": "14.0"
     }
   ],
