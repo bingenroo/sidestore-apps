@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.120",
+          "buildVersion": "120",
+          "date": "2026-12-07",
+          "localizedDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
+          "size": 26034288,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "0.0.119",
           "buildVersion": "119",
           "date": "2026-12-07",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.111/Slote-0.0.111.ipa",
           "size": 25886761,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.110",
-          "buildVersion": "110",
-          "date": "2026-11-30",
-          "localizedDescription": "Sync safety: moves and pins reach every device; an open note no longer undoes a move, pin or delete; edits made while a PDF uploads are kept; a library of only archived or trashed notes is no longer cleared by sync; deleting a folder keeps all its notes; libraries over 1,000 notes sync fully.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.110/Slote-0.0.110.ipa",
-          "size": 25887064,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.119",
+      "version": "0.0.120",
       "versionDate": "2026-12-07",
-      "versionDescription": "Fix rich iPhone paste, preserve linked images and diagram previews, and add editable timeline and diagram blocks for notes and MCP imports.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.119/Slote-0.0.119.ipa",
-      "size": 26033544,
+      "versionDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
+      "size": 26034288,
       "minOSVersion": "14.0"
     }
   ],
