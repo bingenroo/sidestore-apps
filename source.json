@@ -32,7 +32,7 @@
           "localizedDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
           "size": 26034288,
-          "minOSVersion": "14.0"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.0.119",
@@ -121,7 +121,7 @@
       "versionDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
       "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
       "size": 26034288,
-      "minOSVersion": "14.0"
+      "minOSVersion": "15.0"
     }
   ],
   "news": []
