@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.123",
+          "buildVersion": "123",
+          "date": "2026-12-08",
+          "localizedDescription": "Keeps table borders visible while scrolling. Tap a cell for table options. Improves copied chat images, photo credits, timeline labels, and message spacing.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.123/Slote-0.0.123.ipa",
+          "size": 26133104,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.122",
           "buildVersion": "122",
           "date": "2026-12-08",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.114/Slote-0.0.114.ipa",
           "size": 25938246,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.113",
-          "buildVersion": "113",
-          "date": "2026-12-01",
-          "localizedDescription": "Sync safety: no folder purge before 2FA or on an empty server list; note purge scoped to its account; safer ghost cleanup",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.113/Slote-0.0.113.ipa",
-          "size": 25904479,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.122",
+      "version": "0.0.123",
       "versionDate": "2026-12-08",
-      "versionDescription": "Mobile note editing: Widgets, draggable diagram shapes and arrows, block removal, iOS edge swipe and rotation.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.122/Slote-0.0.122.ipa",
-      "size": 26135623,
+      "versionDescription": "Keeps table borders visible while scrolling. Tap a cell for table options. Improves copied chat images, photo credits, timeline labels, and message spacing.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.123/Slote-0.0.123.ipa",
+      "size": 26133104,
       "minOSVersion": "15.0"
     }
   ],
