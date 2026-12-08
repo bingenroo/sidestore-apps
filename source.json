@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.0.121",
+          "buildVersion": "121",
+          "date": "2026-12-08",
+          "localizedDescription": "Widget Library in Create Note, with embedded image rows, source badges, editable timelines and copyable message cards.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.121/Slote-0.0.121.ipa",
+          "size": 26099681,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.120",
           "buildVersion": "120",
           "date": "2026-12-07",
@@ -105,22 +114,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.112/Slote-0.0.112.ipa",
           "size": 25903126,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.111",
-          "buildVersion": "111",
-          "date": "2026-11-30",
-          "localizedDescription": "Notes from Claude keep fenced code; an opening H1 shows once as the title",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.111/Slote-0.0.111.ipa",
-          "size": 25886761,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.120",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
-      "size": 26034288,
+      "version": "0.0.121",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Widget Library in Create Note, with embedded image rows, source badges, editable timelines and copyable message cards.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.121/Slote-0.0.121.ipa",
+      "size": 26099681,
       "minOSVersion": "15.0"
     }
   ],
