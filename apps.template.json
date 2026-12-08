@@ -8,10 +8,20 @@
     "iconURL": "https://raw.githubusercontent.com/bingenroo/sidestore-apps/main/icons/slote.png",
     "tintColor": "#3B6EA5",
     "category": "productivity",
-    "screenshotURLs": [
-      "https://slote-website.vercel.app/demo/home-phone.light.webp",
-      "https://slote-website.vercel.app/demo/home-phone.dark.webp"
-    ],
+    "screenshots": {
+      "iphone": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/bingenroo/sidestore-apps/main/screenshots/slote/iphone-home-light.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/bingenroo/sidestore-apps/main/screenshots/slote/iphone-home-dark.png",
+          "width": 1206,
+          "height": 2622
+        }
+      ]
+    },
     "appPermissions": {
       "entitlements": [],
       "privacy": {}
