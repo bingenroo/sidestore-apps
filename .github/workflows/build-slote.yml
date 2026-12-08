@@ -39,7 +39,6 @@ concurrency:
 env:
   APP_NAME: Slote
   BUNDLE_ID: io.slote
-  MIN_OS: '14.0'
   RELEASE_PREFIX: slote
   LOG: ${{ github.workspace }}/build.log
 
@@ -160,10 +159,13 @@ jobs:
           ( cd "$RUNNER_TEMP/payload" && zip -qry "$IPA" Payload )
           echo "ipa=$IPA" >> "$GITHUB_OUTPUT"
           echo "size=$(stat -f%z "$IPA")" >> "$GITHUB_OUTPUT"
+          MIN_OS=$(/usr/libexec/PlistBuddy -c "Print MinimumOSVersion" "$RUNNER_TEMP/payload/Payload/Runner.app/Info.plist")
+          echo "minimum_os=$MIN_OS" >> "$GITHUB_OUTPUT"
 
       - name: Publish release and source.json
         env:
           GH_TOKEN: ${{ github.token }}
+          MIN_OS: ${{ steps.pkg.outputs.minimum_os }}
           # Via env, never interpolated into the script body: a note containing
           # a quote or backtick would otherwise be pasted straight into bash.
           INPUT_NOTES: ${{ inputs.notes }}
