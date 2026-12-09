@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.124",
+          "buildVersion": "124",
+          "date": "2026-12-09",
+          "localizedDescription": "Preserve ChatGPT billing and calculator cards, cost comparisons, and editable timelines. Keep available images and links and label missing source content.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.124/Slote-0.0.124.ipa",
+          "size": 26149774,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.123",
           "buildVersion": "123",
           "date": "2026-12-08",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.115/Slote-0.0.115.ipa",
           "size": 25953031,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.114",
-          "buildVersion": "114",
-          "date": "2026-12-02",
-          "localizedDescription": "Tables: add, move and delete rows and columns (dot grips, Tab adds a row, right-click menu). One-tap highlight in the last colour (Ctrl/Cmd+Shift+H). Undo after a table edit puts the caret back. Search results show the matching words. Palette: theme, new folder, export. Settings fit a narrow window. Linked .md notes refuse Draw and text boxes.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.114/Slote-0.0.114.ipa",
-          "size": 25938246,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.123",
-      "versionDate": "2026-12-08",
-      "versionDescription": "Keeps table borders visible while scrolling. Tap a cell for table options. Improves copied chat images, photo credits, timeline labels, and message spacing.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.123/Slote-0.0.123.ipa",
-      "size": 26133104,
+      "version": "0.0.124",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Preserve ChatGPT billing and calculator cards, cost comparisons, and editable timelines. Keep available images and links and label missing source content.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.124/Slote-0.0.124.ipa",
+      "size": 26149774,
       "minOSVersion": "15.0"
     }
   ],
