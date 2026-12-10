@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.125",
+          "buildVersion": "125",
+          "date": "2026-12-10",
+          "localizedDescription": "Slote build from 52b09590.\n\n- Digital PDFs use their embedded text for library search, in-note Find, selection and copy. Scanned pages can still use text recognition.\n- Lasso conversion preserves strokes it cannot read. Android retries handwriting recognition while its model finishes downloading.\n- ChatGPT Copy preserves billing cards, calculator results, comparison tables and readable citations. Paste and MCP imports keep supplied links and media, including linked SVG captions and raster fallbacks.\n- Pressing Enter keeps highlights, bold and other formatting. Pasted HTML highlights appear in yellow.\n- CSV grids and PDF export cap each row at 50 columns and show a note when columns are omitted (a8c5fed7).",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.125/Slote-0.0.125.ipa",
+          "size": 26263483,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.124",
           "buildVersion": "124",
           "date": "2026-12-09",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.116/Slote-0.0.116.ipa",
           "size": 25959169,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.115",
-          "buildVersion": "115",
-          "date": "2026-12-02",
-          "localizedDescription": "Keep notes and folders edited during sync, restore older notes from Trash, and catch up on changes missed while offline.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.115/Slote-0.0.115.ipa",
-          "size": 25953031,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.124",
-      "versionDate": "2026-12-09",
-      "versionDescription": "Preserve ChatGPT billing and calculator cards, cost comparisons, and editable timelines. Keep available images and links and label missing source content.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.124/Slote-0.0.124.ipa",
-      "size": 26149774,
+      "version": "0.0.125",
+      "versionDate": "2026-12-10",
+      "versionDescription": "Slote build from 52b09590.\n\n- Digital PDFs use their embedded text for library search, in-note Find, selection and copy. Scanned pages can still use text recognition.\n- Lasso conversion preserves strokes it cannot read. Android retries handwriting recognition while its model finishes downloading.\n- ChatGPT Copy preserves billing cards, calculator results, comparison tables and readable citations. Paste and MCP imports keep supplied links and media, including linked SVG captions and raster fallbacks.\n- Pressing Enter keeps highlights, bold and other formatting. Pasted HTML highlights appear in yellow.\n- CSV grids and PDF export cap each row at 50 columns and show a note when columns are omitted (a8c5fed7).",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.125/Slote-0.0.125.ipa",
+      "size": 26263483,
       "minOSVersion": "15.0"
     }
   ],
