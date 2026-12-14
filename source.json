@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.126",
+          "buildVersion": "126",
+          "date": "2026-12-14",
+          "localizedDescription": "Ink look: home shows notes as Days, Pages or Contents; a drawing by each note title (change it from the note menu); Slo in the side panel; new Drawings settings; Read/Type/Draw labels; Full format toolbar and Floating mode pill now work",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.126/Slote-0.0.126.ipa",
+          "size": 28688484,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.125",
           "buildVersion": "125",
           "date": "2026-12-10",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.117/Slote-0.0.117.ipa",
           "size": 25973003,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.116",
-          "buildVersion": "116",
-          "date": "2026-12-02",
-          "localizedDescription": "Sign-in and key fixes: a pasted code replaces the old one, two-step sign-in can't hang, deleting your account forgets this device's key",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.116/Slote-0.0.116.ipa",
-          "size": 25959169,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.125",
-      "versionDate": "2026-12-10",
-      "versionDescription": "Slote build from 52b09590.\n\n- Digital PDFs use their embedded text for library search, in-note Find, selection and copy. Scanned pages can still use text recognition.\n- Lasso conversion preserves strokes it cannot read. Android retries handwriting recognition while its model finishes downloading.\n- ChatGPT Copy preserves billing cards, calculator results, comparison tables and readable citations. Paste and MCP imports keep supplied links and media, including linked SVG captions and raster fallbacks.\n- Pressing Enter keeps highlights, bold and other formatting. Pasted HTML highlights appear in yellow.\n- CSV grids and PDF export cap each row at 50 columns and show a note when columns are omitted (a8c5fed7).",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.125/Slote-0.0.125.ipa",
-      "size": 26263483,
+      "version": "0.0.126",
+      "versionDate": "2026-12-14",
+      "versionDescription": "Ink look: home shows notes as Days, Pages or Contents; a drawing by each note title (change it from the note menu); Slo in the side panel; new Drawings settings; Read/Type/Draw labels; Full format toolbar and Floating mode pill now work",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.126/Slote-0.0.126.ipa",
+      "size": 28688484,
       "minOSVersion": "15.0"
     }
   ],
