@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.129",
+          "buildVersion": "129",
+          "date": "2026-12-15",
+          "localizedDescription": "Margin notes skip handwriting-recognition noise (plus 0.0.128: Ink home list, month groups, sidebar underline, emoji crash fix)",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.129/Slote-0.0.129.ipa",
+          "size": 28692978,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.128",
           "buildVersion": "128",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
           "size": 26034288,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.119",
-          "buildVersion": "119",
-          "date": "2026-12-07",
-          "localizedDescription": "Fix rich iPhone paste, preserve linked images and diagram previews, and add editable timeline and diagram blocks for notes and MCP imports.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.119/Slote-0.0.119.ipa",
-          "size": 26033544,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.128",
+      "version": "0.0.129",
       "versionDate": "2026-12-15",
-      "versionDescription": "Ink home is the board list (pins first, month groups), sidebar underline, emoji preview crash fix, phone greeting gap, one name for untitled notes, no signed-out R2 deletes",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.128/Slote-0.0.128.ipa",
-      "size": 28691937,
+      "versionDescription": "Margin notes skip handwriting-recognition noise (plus 0.0.128: Ink home list, month groups, sidebar underline, emoji crash fix)",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.129/Slote-0.0.129.ipa",
+      "size": 28692978,
       "minOSVersion": "15.0"
     }
   ],
