@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.127",
+          "buildVersion": "127",
+          "date": "2026-12-14",
+          "localizedDescription": "Ink look, part 2: a figure on the welcome screen, Slo on the sign-in titles, drawings on empty pages, Trash shows days left with Restore and Delete forever, Shared with me back in the side panel; saves battery on Low Power and mobile data",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.127/Slote-0.0.127.ipa",
+          "size": 28687979,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.126",
           "buildVersion": "126",
           "date": "2026-12-14",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.118/Slote-0.0.118.ipa",
           "size": 26004538,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.0.117",
-          "buildVersion": "117",
-          "date": "2026-12-02",
-          "localizedDescription": "Imports: files over the size limit are refused before they are read; opened and dropped files take their file name as the title, never their folder path; Dew shows a cue while a big import runs; Windows no longer resets your default apps on every launch; two uploads of one PDF no longer overwrite each other.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.117/Slote-0.0.117.ipa",
-          "size": 25973003,
-          "minOSVersion": "14.0"
         }
       ],
-      "version": "0.0.126",
+      "version": "0.0.127",
       "versionDate": "2026-12-14",
-      "versionDescription": "Ink look: home shows notes as Days, Pages or Contents; a drawing by each note title (change it from the note menu); Slo in the side panel; new Drawings settings; Read/Type/Draw labels; Full format toolbar and Floating mode pill now work",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.126/Slote-0.0.126.ipa",
-      "size": 28688484,
+      "versionDescription": "Ink look, part 2: a figure on the welcome screen, Slo on the sign-in titles, drawings on empty pages, Trash shows days left with Restore and Delete forever, Shared with me back in the side panel; saves battery on Low Power and mobile data",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.127/Slote-0.0.127.ipa",
+      "size": 28687979,
       "minOSVersion": "15.0"
     }
   ],
