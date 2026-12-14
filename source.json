@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.136",
+          "buildVersion": "136",
+          "date": "2026-12-15",
+          "localizedDescription": "Title icon strokes load from an asset (smaller web download)",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.136/Slote-0.0.136.ipa",
+          "size": 28821436,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.135",
           "buildVersion": "135",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.127/Slote-0.0.127.ipa",
           "size": 28687979,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.126",
-          "buildVersion": "126",
-          "date": "2026-12-14",
-          "localizedDescription": "Ink look: home shows notes as Days, Pages or Contents; a drawing by each note title (change it from the note menu); Slo in the side panel; new Drawings settings; Read/Type/Draw labels; Full format toolbar and Floating mode pill now work",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.126/Slote-0.0.126.ipa",
-          "size": 28688484,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.135",
+      "version": "0.0.136",
       "versionDate": "2026-12-15",
-      "versionDescription": "Home story reads as one unit to screen readers",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.135/Slote-0.0.135.ipa",
-      "size": 28876719,
+      "versionDescription": "Title icon strokes load from an asset (smaller web download)",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.136/Slote-0.0.136.ipa",
+      "size": 28821436,
       "minOSVersion": "15.0"
     }
   ],
