@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.130",
+          "buildVersion": "130",
+          "date": "2026-12-15",
+          "localizedDescription": "Side panel rebuilt to the board: brush icons, search + new note row, note tab, folder chevrons",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.130/Slote-0.0.130.ipa",
+          "size": 28697651,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.129",
           "buildVersion": "129",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.121/Slote-0.0.121.ipa",
           "size": 26099681,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.120",
-          "buildVersion": "120",
-          "date": "2026-12-07",
-          "localizedDescription": "Fix rich iPhone paste, including RTF links and original attached image bytes. Preserve linked media and diagram previews, and author editable timelines and diagrams in notes and MCP imports.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.120/Slote-0.0.120.ipa",
-          "size": 26034288,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.129",
+      "version": "0.0.130",
       "versionDate": "2026-12-15",
-      "versionDescription": "Margin notes skip handwriting-recognition noise (plus 0.0.128: Ink home list, month groups, sidebar underline, emoji crash fix)",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.129/Slote-0.0.129.ipa",
-      "size": 28692978,
+      "versionDescription": "Side panel rebuilt to the board: brush icons, search + new note row, note tab, folder chevrons",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.130/Slote-0.0.130.ipa",
+      "size": 28697651,
       "minOSVersion": "15.0"
     }
   ],
