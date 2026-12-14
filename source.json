@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.133",
+          "buildVersion": "133",
+          "date": "2026-12-15",
+          "localizedDescription": "Slo's peek, nap and hang poses stay cut at their box (no stray ground line)",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.133/Slote-0.0.133.ipa",
+          "size": 28874225,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.132",
           "buildVersion": "132",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.124/Slote-0.0.124.ipa",
           "size": 26149774,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.123",
-          "buildVersion": "123",
-          "date": "2026-12-08",
-          "localizedDescription": "Keeps table borders visible while scrolling. Tap a cell for table options. Improves copied chat images, photo credits, timeline labels, and message spacing.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.123/Slote-0.0.123.ipa",
-          "size": 26133104,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.132",
+      "version": "0.0.133",
       "versionDate": "2026-12-15",
-      "versionDescription": "Title icons by note titles, painted New note and Read/Type/Draw, home stories, side panel date and hill fixes",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.132/Slote-0.0.132.ipa",
-      "size": 28877863,
+      "versionDescription": "Slo's peek, nap and hang poses stay cut at their box (no stray ground line)",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.133/Slote-0.0.133.ipa",
+      "size": 28874225,
       "minOSVersion": "15.0"
     }
   ],
