@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.134",
+          "buildVersion": "134",
+          "date": "2026-12-15",
+          "localizedDescription": "New note button keeps its edge over a story's paint (page-colour rim)",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.134/Slote-0.0.134.ipa",
+          "size": 28877055,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.133",
           "buildVersion": "133",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.125/Slote-0.0.125.ipa",
           "size": 26263483,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.124",
-          "buildVersion": "124",
-          "date": "2026-12-09",
-          "localizedDescription": "Preserve ChatGPT billing and calculator cards, cost comparisons, and editable timelines. Keep available images and links and label missing source content.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.124/Slote-0.0.124.ipa",
-          "size": 26149774,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.133",
+      "version": "0.0.134",
       "versionDate": "2026-12-15",
-      "versionDescription": "Slo's peek, nap and hang poses stay cut at their box (no stray ground line)",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.133/Slote-0.0.133.ipa",
-      "size": 28874225,
+      "versionDescription": "New note button keeps its edge over a story's paint (page-colour rim)",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.134/Slote-0.0.134.ipa",
+      "size": 28877055,
       "minOSVersion": "15.0"
     }
   ],
