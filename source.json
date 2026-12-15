@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.137",
+          "buildVersion": "137",
+          "date": "2026-12-15",
+          "localizedDescription": "board-match audit round 3: figures never cover titles, Pages/Contents share the Days column, Ctrl K centred, dock 42, restore keeps history, search bands, containers, settings",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.137/Slote-0.0.137.ipa",
+          "size": 28886271,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.136",
           "buildVersion": "136",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.128/Slote-0.0.128.ipa",
           "size": 28691937,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.127",
-          "buildVersion": "127",
-          "date": "2026-12-14",
-          "localizedDescription": "Ink look, part 2: a figure on the welcome screen, Slo on the sign-in titles, drawings on empty pages, Trash shows days left with Restore and Delete forever, Shared with me back in the side panel; saves battery on Low Power and mobile data",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.127/Slote-0.0.127.ipa",
-          "size": 28687979,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.136",
+      "version": "0.0.137",
       "versionDate": "2026-12-15",
-      "versionDescription": "Title icon strokes load from an asset (smaller web download)",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.136/Slote-0.0.136.ipa",
-      "size": 28821436,
+      "versionDescription": "board-match audit round 3: figures never cover titles, Pages/Contents share the Days column, Ctrl K centred, dock 42, restore keeps history, search bands, containers, settings",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.137/Slote-0.0.137.ipa",
+      "size": 28886271,
       "minOSVersion": "15.0"
     }
   ],
