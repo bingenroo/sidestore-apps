@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.138",
+          "buildVersion": "138",
+          "date": "2026-12-17",
+          "localizedDescription": "Sync keeps the newer note and remembers deletes; unsynced edits to a note deleted elsewhere go to Trash; sharing, feedback files and PDF uploads follow the new server limits. Update before attaching files or uploading PDFs.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.138/Slote-0.0.138.ipa",
+          "size": 28888947,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.137",
           "buildVersion": "137",
           "date": "2026-12-15",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.129/Slote-0.0.129.ipa",
           "size": 28692978,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.128",
-          "buildVersion": "128",
-          "date": "2026-12-15",
-          "localizedDescription": "Ink home is the board list (pins first, month groups), sidebar underline, emoji preview crash fix, phone greeting gap, one name for untitled notes, no signed-out R2 deletes",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.128/Slote-0.0.128.ipa",
-          "size": 28691937,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.137",
-      "versionDate": "2026-12-15",
-      "versionDescription": "board-match audit round 3: figures never cover titles, Pages/Contents share the Days column, Ctrl K centred, dock 42, restore keeps history, search bands, containers, settings",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.137/Slote-0.0.137.ipa",
-      "size": 28886271,
+      "version": "0.0.138",
+      "versionDate": "2026-12-17",
+      "versionDescription": "Sync keeps the newer note and remembers deletes; unsynced edits to a note deleted elsewhere go to Trash; sharing, feedback files and PDF uploads follow the new server limits. Update before attaching files or uploading PDFs.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.138/Slote-0.0.138.ipa",
+      "size": 28888947,
       "minOSVersion": "15.0"
     }
   ],
