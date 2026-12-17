@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.142",
+          "buildVersion": "142",
+          "date": "2026-12-17",
+          "localizedDescription": "Paint setting: Colours or Mono clay. Empty page: a sleeping Slo until you type or draw. Dark-mode text colours read, image Brightness, resend pop-up focus, caret kept when a note syncs.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.142/Slote-0.0.142.ipa",
+          "size": 28910871,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.141",
           "buildVersion": "141",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.133/Slote-0.0.133.ipa",
           "size": 28874225,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.132",
-          "buildVersion": "132",
-          "date": "2026-12-15",
-          "localizedDescription": "Title icons by note titles, painted New note and Read/Type/Draw, home stories, side panel date and hill fixes",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.132/Slote-0.0.132.ipa",
-          "size": 28877863,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.141",
+      "version": "0.0.142",
       "versionDate": "2026-12-17",
-      "versionDescription": "Version history: drawings stay on the page on iPad. Turning an iPad or narrowing a window with something open no longer closes your note.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.141/Slote-0.0.141.ipa",
-      "size": 28914593,
+      "versionDescription": "Paint setting: Colours or Mono clay. Empty page: a sleeping Slo until you type or draw. Dark-mode text colours read, image Brightness, resend pop-up focus, caret kept when a note syncs.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.142/Slote-0.0.142.ipa",
+      "size": 28910871,
       "minOSVersion": "15.0"
     }
   ],
