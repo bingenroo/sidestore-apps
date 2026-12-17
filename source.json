@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.143",
+          "buildVersion": "143",
+          "date": "2026-12-17",
+          "localizedDescription": "Slo takes every place the pixel mascot had. Slo leaves the tool bar as soon as you type or draw. Settings search finds Paint.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.143/Slote-0.0.143.ipa",
+          "size": 28875784,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.142",
           "buildVersion": "142",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.134/Slote-0.0.134.ipa",
           "size": 28877055,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.133",
-          "buildVersion": "133",
-          "date": "2026-12-15",
-          "localizedDescription": "Slo's peek, nap and hang poses stay cut at their box (no stray ground line)",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.133/Slote-0.0.133.ipa",
-          "size": 28874225,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.142",
+      "version": "0.0.143",
       "versionDate": "2026-12-17",
-      "versionDescription": "Paint setting: Colours or Mono clay. Empty page: a sleeping Slo until you type or draw. Dark-mode text colours read, image Brightness, resend pop-up focus, caret kept when a note syncs.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.142/Slote-0.0.142.ipa",
-      "size": 28910871,
+      "versionDescription": "Slo takes every place the pixel mascot had. Slo leaves the tool bar as soon as you type or draw. Settings search finds Paint.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.143/Slote-0.0.143.ipa",
+      "size": 28875784,
       "minOSVersion": "15.0"
     }
   ],
