@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.144",
+          "buildVersion": "144",
+          "date": "2026-12-17",
+          "localizedDescription": "Closing a note no longer trips the toast. Everything from 0.0.143: Slo in every place the pixel mascot had.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.144/Slote-0.0.144.ipa",
+          "size": 28875518,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.143",
           "buildVersion": "143",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.135/Slote-0.0.135.ipa",
           "size": 28876719,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.134",
-          "buildVersion": "134",
-          "date": "2026-12-15",
-          "localizedDescription": "New note button keeps its edge over a story's paint (page-colour rim)",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.134/Slote-0.0.134.ipa",
-          "size": 28877055,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.143",
+      "version": "0.0.144",
       "versionDate": "2026-12-17",
-      "versionDescription": "Slo takes every place the pixel mascot had. Slo leaves the tool bar as soon as you type or draw. Settings search finds Paint.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.143/Slote-0.0.143.ipa",
-      "size": 28875784,
+      "versionDescription": "Closing a note no longer trips the toast. Everything from 0.0.143: Slo in every place the pixel mascot had.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.144/Slote-0.0.144.ipa",
+      "size": 28875518,
       "minOSVersion": "15.0"
     }
   ],
