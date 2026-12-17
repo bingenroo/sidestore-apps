@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.141",
+          "buildVersion": "141",
+          "date": "2026-12-17",
+          "localizedDescription": "Version history: drawings stay on the page on iPad. Turning an iPad or narrowing a window with something open no longer closes your note.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.141/Slote-0.0.141.ipa",
+          "size": 28914593,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.140",
           "buildVersion": "140",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.132/Slote-0.0.132.ipa",
           "size": 28877863,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.131",
-          "buildVersion": "131",
-          "date": "2026-12-15",
-          "localizedDescription": "Settings restyled to the board: ruled rows, brush icons, ink toggles, underlined choices, Account regrouped",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.131/Slote-0.0.131.ipa",
-          "size": 28705977,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.140",
+      "version": "0.0.141",
       "versionDate": "2026-12-17",
-      "versionDescription": "Version history: choose a time to see that version before you restore it. Restoring a brand new note shows at once. Safer sync, steadier ink, larger text fixes.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.140/Slote-0.0.140.ipa",
-      "size": 28912268,
+      "versionDescription": "Version history: drawings stay on the page on iPad. Turning an iPad or narrowing a window with something open no longer closes your note.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.141/Slote-0.0.141.ipa",
+      "size": 28914593,
       "minOSVersion": "15.0"
     }
   ],
