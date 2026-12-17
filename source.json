@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.145",
+          "buildVersion": "145",
+          "date": "2026-12-17",
+          "localizedDescription": "Bold and size changes keep the selection on the words. The outline fade no longer ends in a hard line.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.145/Slote-0.0.145.ipa",
+          "size": 28877249,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.144",
           "buildVersion": "144",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.136/Slote-0.0.136.ipa",
           "size": 28821436,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.135",
-          "buildVersion": "135",
-          "date": "2026-12-15",
-          "localizedDescription": "Home story reads as one unit to screen readers",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.135/Slote-0.0.135.ipa",
-          "size": 28876719,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.144",
+      "version": "0.0.145",
       "versionDate": "2026-12-17",
-      "versionDescription": "Closing a note no longer trips the toast. Everything from 0.0.143: Slo in every place the pixel mascot had.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.144/Slote-0.0.144.ipa",
-      "size": 28875518,
+      "versionDescription": "Bold and size changes keep the selection on the words. The outline fade no longer ends in a hard line.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.145/Slote-0.0.145.ipa",
+      "size": 28877249,
       "minOSVersion": "15.0"
     }
   ],
