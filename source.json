@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.146",
+          "buildVersion": "146",
+          "date": "2026-12-18",
+          "localizedDescription": "Desktop format bar stays in the note pane and keeps its size; Source Serif and Open Sans apply; diagrams read as their labels, keep a ring in dark and grow with the text; list numbers stay whole at 150%; six home stories; highlights follow the text size.",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.146/Slote-0.0.146.ipa",
+          "size": 30089793,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.145",
           "buildVersion": "145",
           "date": "2026-12-17",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.137/Slote-0.0.137.ipa",
           "size": 28886271,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.136",
-          "buildVersion": "136",
-          "date": "2026-12-15",
-          "localizedDescription": "Title icon strokes load from an asset (smaller web download)",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.136/Slote-0.0.136.ipa",
-          "size": 28821436,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.145",
-      "versionDate": "2026-12-17",
-      "versionDescription": "Bold and size changes keep the selection on the words. The outline fade no longer ends in a hard line.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.145/Slote-0.0.145.ipa",
-      "size": 28877249,
+      "version": "0.0.146",
+      "versionDate": "2026-12-18",
+      "versionDescription": "Desktop format bar stays in the note pane and keeps its size; Source Serif and Open Sans apply; diagrams read as their labels, keep a ring in dark and grow with the text; list numbers stay whole at 150%; six home stories; highlights follow the text size.",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.146/Slote-0.0.146.ipa",
+      "size": 30089793,
       "minOSVersion": "15.0"
     }
   ],
