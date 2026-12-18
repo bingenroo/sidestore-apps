@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.147",
+          "buildVersion": "147",
+          "date": "2026-12-18",
+          "localizedDescription": "- fix(ui): Escape closes the drop-down menus\n- feat(ship): continuous delivery from wip to the iPhone, iPad and Windows",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.147/Slote-0.0.147.ipa",
+          "size": 30089549,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.146",
           "buildVersion": "146",
           "date": "2026-12-18",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.138/Slote-0.0.138.ipa",
           "size": 28888947,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.137",
-          "buildVersion": "137",
-          "date": "2026-12-15",
-          "localizedDescription": "board-match audit round 3: figures never cover titles, Pages/Contents share the Days column, Ctrl K centred, dock 42, restore keeps history, search bands, containers, settings",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.137/Slote-0.0.137.ipa",
-          "size": 28886271,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.146",
+      "version": "0.0.147",
       "versionDate": "2026-12-18",
-      "versionDescription": "Desktop format bar stays in the note pane and keeps its size; Source Serif and Open Sans apply; diagrams read as their labels, keep a ring in dark and grow with the text; list numbers stay whole at 150%; six home stories; highlights follow the text size.",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.146/Slote-0.0.146.ipa",
-      "size": 30089793,
+      "versionDescription": "- fix(ui): Escape closes the drop-down menus\n- feat(ship): continuous delivery from wip to the iPhone, iPad and Windows",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.147/Slote-0.0.147.ipa",
+      "size": 30089549,
       "minOSVersion": "15.0"
     }
   ],
