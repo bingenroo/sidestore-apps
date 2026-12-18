@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.148",
+          "buildVersion": "148",
+          "date": "2026-12-18",
+          "localizedDescription": "- feat(ui): ink spinners and progress, and house widgets on the remaining stock screens\n- feat(ui): draw panels, diagram editor and note-body buttons drop the stock Material look\n- feat(ui): an ink loading spinner; sliders and scrollbars take the house look app-wide\n- feat(canvas): text box frames are drawn by hand, in the theme's ink\n- feat(ui): sheets are a floating paper slip in the Ink look\n- style(ink): braces on the clay layer's if, for the components lint\n- style: dart format on the new files CI checks\n- fix(ship): the 2 h gap counts from when a release was published",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.148/Slote-0.0.148.ipa",
+          "size": 29950320,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.147",
           "buildVersion": "147",
           "date": "2026-12-18",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.139/Slote-0.0.139.ipa",
           "size": 28895244,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.138",
-          "buildVersion": "138",
-          "date": "2026-12-17",
-          "localizedDescription": "Sync keeps the newer note and remembers deletes; unsynced edits to a note deleted elsewhere go to Trash; sharing, feedback files and PDF uploads follow the new server limits. Update before attaching files or uploading PDFs.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.138/Slote-0.0.138.ipa",
-          "size": 28888947,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.147",
+      "version": "0.0.148",
       "versionDate": "2026-12-18",
-      "versionDescription": "- fix(ui): Escape closes the drop-down menus\n- feat(ship): continuous delivery from wip to the iPhone, iPad and Windows",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.147/Slote-0.0.147.ipa",
-      "size": 30089549,
+      "versionDescription": "- feat(ui): ink spinners and progress, and house widgets on the remaining stock screens\n- feat(ui): draw panels, diagram editor and note-body buttons drop the stock Material look\n- feat(ui): an ink loading spinner; sliders and scrollbars take the house look app-wide\n- feat(canvas): text box frames are drawn by hand, in the theme's ink\n- feat(ui): sheets are a floating paper slip in the Ink look\n- style(ink): braces on the clay layer's if, for the components lint\n- style: dart format on the new files CI checks\n- fix(ship): the 2 h gap counts from when a release was published",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.148/Slote-0.0.148.ipa",
+      "size": 29950320,
       "minOSVersion": "15.0"
     }
   ],
