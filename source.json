@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.149",
+          "buildVersion": "149",
+          "date": "2026-12-23",
+          "localizedDescription": "- Mac and iPhone auto-installs: ask for the Xcode sign-in once a day",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.149/Slote-0.0.149.ipa",
+          "size": 29950318,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.148",
           "buildVersion": "148",
           "date": "2026-12-18",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.140/Slote-0.0.140.ipa",
           "size": 28912268,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.139",
-          "buildVersion": "139",
-          "date": "2026-12-17",
-          "localizedDescription": "Images on someone else's server wait for Load image; code blocks: any tag spelling, show source, Find looks inside; done tasks strike links; opening a drawing on another screen size no longer re-saves it; offline first start offers Try again.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.139/Slote-0.0.139.ipa",
-          "size": 28895244,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.148",
-      "versionDate": "2026-12-18",
-      "versionDescription": "- feat(ui): ink spinners and progress, and house widgets on the remaining stock screens\n- feat(ui): draw panels, diagram editor and note-body buttons drop the stock Material look\n- feat(ui): an ink loading spinner; sliders and scrollbars take the house look app-wide\n- feat(canvas): text box frames are drawn by hand, in the theme's ink\n- feat(ui): sheets are a floating paper slip in the Ink look\n- style(ink): braces on the clay layer's if, for the components lint\n- style: dart format on the new files CI checks\n- fix(ship): the 2 h gap counts from when a release was published",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.148/Slote-0.0.148.ipa",
-      "size": 29950320,
+      "version": "0.0.149",
+      "versionDate": "2026-12-23",
+      "versionDescription": "- Mac and iPhone auto-installs: ask for the Xcode sign-in once a day",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.149/Slote-0.0.149.ipa",
+      "size": 29950318,
       "minOSVersion": "15.0"
     }
   ],
