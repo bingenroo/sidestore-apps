@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.150",
+          "buildVersion": "150",
+          "date": "2026-12-24",
+          "localizedDescription": "- fix(sharing): one flag in the phone's hold menu, so Delete stays on screen\n- test(sharing): block and report in the app, and people trying to get round a block\n- feat(sharing): report and block from every place a person's name shows",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.150/Slote-0.0.150.ipa",
+          "size": 29976467,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.149",
           "buildVersion": "149",
           "date": "2026-12-23",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.141/Slote-0.0.141.ipa",
           "size": 28914593,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.140",
-          "buildVersion": "140",
-          "date": "2026-12-17",
-          "localizedDescription": "Version history: choose a time to see that version before you restore it. Restoring a brand new note shows at once. Safer sync, steadier ink, larger text fixes.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.140/Slote-0.0.140.ipa",
-          "size": 28912268,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.149",
-      "versionDate": "2026-12-23",
-      "versionDescription": "- Mac and iPhone auto-installs: ask for the Xcode sign-in once a day",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.149/Slote-0.0.149.ipa",
-      "size": 29950318,
+      "version": "0.0.150",
+      "versionDate": "2026-12-24",
+      "versionDescription": "- fix(sharing): one flag in the phone's hold menu, so Delete stays on screen\n- test(sharing): block and report in the app, and people trying to get round a block\n- feat(sharing): report and block from every place a person's name shows",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.150/Slote-0.0.150.ipa",
+      "size": 29976467,
       "minOSVersion": "15.0"
     }
   ],
