@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.151",
+          "buildVersion": "151",
+          "date": "2026-12-26",
+          "localizedDescription": "- fix(home): show the empty state at once when signed out with no notes\n- fix(ios): never sign while the Mac is locked, so Xcode keeps its Apple account",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.151/Slote-0.0.151.ipa",
+          "size": 29976395,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.150",
           "buildVersion": "150",
           "date": "2026-12-24",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.142/Slote-0.0.142.ipa",
           "size": 28910871,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.141",
-          "buildVersion": "141",
-          "date": "2026-12-17",
-          "localizedDescription": "Version history: drawings stay on the page on iPad. Turning an iPad or narrowing a window with something open no longer closes your note.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.141/Slote-0.0.141.ipa",
-          "size": 28914593,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.150",
-      "versionDate": "2026-12-24",
-      "versionDescription": "- fix(sharing): one flag in the phone's hold menu, so Delete stays on screen\n- test(sharing): block and report in the app, and people trying to get round a block\n- feat(sharing): report and block from every place a person's name shows",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.150/Slote-0.0.150.ipa",
-      "size": 29976467,
+      "version": "0.0.151",
+      "versionDate": "2026-12-26",
+      "versionDescription": "- fix(home): show the empty state at once when signed out with no notes\n- fix(ios): never sign while the Mac is locked, so Xcode keeps its Apple account",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.151/Slote-0.0.151.ipa",
+      "size": 29976395,
       "minOSVersion": "15.0"
     }
   ],
