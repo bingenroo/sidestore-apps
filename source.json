@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.152",
+          "buildVersion": "152",
+          "date": "2026-12-27",
+          "localizedDescription": "- fix(markdown): a .md file open in Slote is read only once another program has finished saving it",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.152/Slote-0.0.152.ipa",
+          "size": 29976493,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.151",
           "buildVersion": "151",
           "date": "2026-12-26",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.143/Slote-0.0.143.ipa",
           "size": 28875784,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.142",
-          "buildVersion": "142",
-          "date": "2026-12-17",
-          "localizedDescription": "Paint setting: Colours or Mono clay. Empty page: a sleeping Slo until you type or draw. Dark-mode text colours read, image Brightness, resend pop-up focus, caret kept when a note syncs.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.142/Slote-0.0.142.ipa",
-          "size": 28910871,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.151",
-      "versionDate": "2026-12-26",
-      "versionDescription": "- fix(home): show the empty state at once when signed out with no notes\n- fix(ios): never sign while the Mac is locked, so Xcode keeps its Apple account",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.151/Slote-0.0.151.ipa",
-      "size": 29976395,
+      "version": "0.0.152",
+      "versionDate": "2026-12-27",
+      "versionDescription": "- fix(markdown): a .md file open in Slote is read only once another program has finished saving it",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.152/Slote-0.0.152.ipa",
+      "size": 29976493,
       "minOSVersion": "15.0"
     }
   ],
