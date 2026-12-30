@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.156",
+          "buildVersion": "156",
+          "date": "2026-12-30",
+          "localizedDescription": "- test: two imports nobody needs\n- test(server): the strangers test also runs with 0059, new files formatted\n- fix(paste): many open brackets on one line no longer stall a paste\n- fix(security): a toast without its full stop, and the analyzer clean again\n- fix(auth): the lock and password pages say the same thing in the same words\n- feat(security): the code that approves a new device has eight signs, in two groups of four\n- fix(security): a new recovery key and another device also ask for the owner while a lock is in use\n- unfinished: fix(security): the review's findings on the master password and the locks\n- unfinished: feat(notes): lock or hide a note, and a lock when Slote opens, both off\n- unfinished: feat(notes): a locked note shows no words in lists, search, share, export or to Claude\n- unfinished: feat(settings): settings say master password for an account that has one\n- unfinished: feat(auth): screens to set, change and recover a master password\n- unfinished: feat(auth): sign in and sign up with the derived value\n- unfinished: feat(crypto): master password derivation, key slot and vault session, switch off",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.156/Slote-0.0.156.ipa",
+          "size": 30084138,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.155",
           "buildVersion": "155",
           "date": "2026-12-30",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.147/Slote-0.0.147.ipa",
           "size": 30089549,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.146",
-          "buildVersion": "146",
-          "date": "2026-12-18",
-          "localizedDescription": "Desktop format bar stays in the note pane and keeps its size; Source Serif and Open Sans apply; diagrams read as their labels, keep a ring in dark and grow with the text; list numbers stay whole at 150%; six home stories; highlights follow the text size.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.146/Slote-0.0.146.ipa",
-          "size": 30089793,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.155",
+      "version": "0.0.156",
       "versionDate": "2026-12-30",
-      "versionDescription": "- revert: the text box repair made the words jump further here\n- fix(export): the EPUB export says when a book's drawings are left out\n- fix(export): a diagram is drawn in a PDF and is Mermaid elsewhere, not raw data\n- fix(paste): Markdown wrapped in HTML is recognised by its line breaks\n- fix(editor): a taller emoji keyboard no longer covers the line\n- fix(shortcuts): shortcuts that do nothing no longer claim a key\n- fix(find): Replace goes on from its place\n- fix(textbox): the words stay in place when you tap into a box\n- fix(find): Find in a note reads the text boxes\n- fix(pdf): a highlight on PDF words is as thick as the words\n- fix(security): approving a device compares the whole key and refuses a wrong one\n- fix(export): a Markdown file holds the note's pictures\n- fix(connector): an entry that arrives twice makes one note\n- fix(pdf): a PDF that can't be opened is fetched once, not at every sync\n- fix(pdf): a failed check no longer counts as a missing PDF\n- fix(backup): a backup fetches its PDFs first and counts the ones it lacks\n- fix(export): an export fetches the pictures that are only in the cloud\n- fix(pictures): one failed download no longer deletes a picture\n- fix(pictures): a picture is found after iOS moved the folder, and sent if it never was\n- fix(pdf): two pages drawn at once no longer spoil each other's saved picture\n- fix(storage): the PDF clean-up leaves files younger than a day alone\n- fix(editor): Quote makes a quote that is saved",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.155/Slote-0.0.155.ipa",
-      "size": 29987922,
+      "versionDescription": "- test: two imports nobody needs\n- test(server): the strangers test also runs with 0059, new files formatted\n- fix(paste): many open brackets on one line no longer stall a paste\n- fix(security): a toast without its full stop, and the analyzer clean again\n- fix(auth): the lock and password pages say the same thing in the same words\n- feat(security): the code that approves a new device has eight signs, in two groups of four\n- fix(security): a new recovery key and another device also ask for the owner while a lock is in use\n- unfinished: fix(security): the review's findings on the master password and the locks\n- unfinished: feat(notes): lock or hide a note, and a lock when Slote opens, both off\n- unfinished: feat(notes): a locked note shows no words in lists, search, share, export or to Claude\n- unfinished: feat(settings): settings say master password for an account that has one\n- unfinished: feat(auth): screens to set, change and recover a master password\n- unfinished: feat(auth): sign in and sign up with the derived value\n- unfinished: feat(crypto): master password derivation, key slot and vault session, switch off",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.156/Slote-0.0.156.ipa",
+      "size": 30084138,
       "minOSVersion": "15.0"
     }
   ],
