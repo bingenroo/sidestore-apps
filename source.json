@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.154",
+          "buildVersion": "154",
+          "date": "2026-12-30",
+          "localizedDescription": "- security: auto-lock also asks for the code after the phone ended Slote",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.154/Slote-0.0.154.ipa",
+          "size": 29980146,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.153",
           "buildVersion": "153",
           "date": "2026-12-30",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.145/Slote-0.0.145.ipa",
           "size": 28877249,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.144",
-          "buildVersion": "144",
-          "date": "2026-12-17",
-          "localizedDescription": "Closing a note no longer trips the toast. Everything from 0.0.143: Slo in every place the pixel mascot had.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.144/Slote-0.0.144.ipa",
-          "size": 28875518,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.153",
+      "version": "0.0.154",
       "versionDate": "2026-12-30",
-      "versionDescription": "- editor: fast Enters no longer copy the words above them",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.153/Slote-0.0.153.ipa",
-      "size": 29979922,
+      "versionDescription": "- security: auto-lock also asks for the code after the phone ended Slote",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.154/Slote-0.0.154.ipa",
+      "size": 29980146,
       "minOSVersion": "15.0"
     }
   ],
