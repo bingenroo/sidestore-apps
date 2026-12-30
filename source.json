@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.157",
+          "buildVersion": "157",
+          "date": "2026-12-31",
+          "localizedDescription": "- security: \"Ask every time\" and \"For this session\" ask at the next start, also after \"Trust this device\"",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.157/Slote-0.0.157.ipa",
+          "size": 30083808,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.156",
           "buildVersion": "156",
           "date": "2026-12-30",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.148/Slote-0.0.148.ipa",
           "size": 29950320,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.147",
-          "buildVersion": "147",
-          "date": "2026-12-18",
-          "localizedDescription": "- fix(ui): Escape closes the drop-down menus\n- feat(ship): continuous delivery from wip to the iPhone, iPad and Windows",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.147/Slote-0.0.147.ipa",
-          "size": 30089549,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.156",
-      "versionDate": "2026-12-30",
-      "versionDescription": "- test: two imports nobody needs\n- test(server): the strangers test also runs with 0059, new files formatted\n- fix(paste): many open brackets on one line no longer stall a paste\n- fix(security): a toast without its full stop, and the analyzer clean again\n- fix(auth): the lock and password pages say the same thing in the same words\n- feat(security): the code that approves a new device has eight signs, in two groups of four\n- fix(security): a new recovery key and another device also ask for the owner while a lock is in use\n- unfinished: fix(security): the review's findings on the master password and the locks\n- unfinished: feat(notes): lock or hide a note, and a lock when Slote opens, both off\n- unfinished: feat(notes): a locked note shows no words in lists, search, share, export or to Claude\n- unfinished: feat(settings): settings say master password for an account that has one\n- unfinished: feat(auth): screens to set, change and recover a master password\n- unfinished: feat(auth): sign in and sign up with the derived value\n- unfinished: feat(crypto): master password derivation, key slot and vault session, switch off",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.156/Slote-0.0.156.ipa",
-      "size": 30084138,
+      "version": "0.0.157",
+      "versionDate": "2026-12-31",
+      "versionDescription": "- security: \"Ask every time\" and \"For this session\" ask at the next start, also after \"Trust this device\"",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.157/Slote-0.0.157.ipa",
+      "size": 30083808,
       "minOSVersion": "15.0"
     }
   ],
