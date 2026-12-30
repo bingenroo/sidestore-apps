@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.153",
+          "buildVersion": "153",
+          "date": "2026-12-30",
+          "localizedDescription": "- editor: fast Enters no longer copy the words above them",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.153/Slote-0.0.153.ipa",
+          "size": 29979922,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.152",
           "buildVersion": "152",
           "date": "2026-12-27",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.144/Slote-0.0.144.ipa",
           "size": 28875518,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.143",
-          "buildVersion": "143",
-          "date": "2026-12-17",
-          "localizedDescription": "Slo takes every place the pixel mascot had. Slo leaves the tool bar as soon as you type or draw. Settings search finds Paint.",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.143/Slote-0.0.143.ipa",
-          "size": 28875784,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.152",
-      "versionDate": "2026-12-27",
-      "versionDescription": "- fix(markdown): a .md file open in Slote is read only once another program has finished saving it",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.152/Slote-0.0.152.ipa",
-      "size": 29976493,
+      "version": "0.0.153",
+      "versionDate": "2026-12-30",
+      "versionDescription": "- editor: fast Enters no longer copy the words above them",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.153/Slote-0.0.153.ipa",
+      "size": 29979922,
       "minOSVersion": "15.0"
     }
   ],
