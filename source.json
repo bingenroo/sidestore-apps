@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.160",
+          "buildVersion": "160",
+          "date": "2027-01-02",
+          "localizedDescription": "- The new list test is formatted as CI wants it",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.160/Slote-0.0.160.ipa",
+          "size": 30088124,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.159",
           "buildVersion": "159",
           "date": "2027-01-02",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.151/Slote-0.0.151.ipa",
           "size": 29976395,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.150",
-          "buildVersion": "150",
-          "date": "2026-12-24",
-          "localizedDescription": "- fix(sharing): one flag in the phone's hold menu, so Delete stays on screen\n- test(sharing): block and report in the app, and people trying to get round a block\n- feat(sharing): report and block from every place a person's name shows",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.150/Slote-0.0.150.ipa",
-          "size": 29976467,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.159",
+      "version": "0.0.160",
       "versionDate": "2027-01-02",
-      "versionDescription": "- fix(editor): a list button before the first tap no longer swallows the note's first line",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.159/Slote-0.0.159.ipa",
-      "size": 30088126,
+      "versionDescription": "- The new list test is formatted as CI wants it",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.160/Slote-0.0.160.ipa",
+      "size": 30088124,
       "minOSVersion": "15.0"
     }
   ],
