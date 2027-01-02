@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.159",
+          "buildVersion": "159",
+          "date": "2027-01-02",
+          "localizedDescription": "- fix(editor): a list button before the first tap no longer swallows the note's first line",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.159/Slote-0.0.159.ipa",
+          "size": 30088126,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.158",
           "buildVersion": "158",
           "date": "2026-12-31",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.150/Slote-0.0.150.ipa",
           "size": 29976467,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.149",
-          "buildVersion": "149",
-          "date": "2026-12-23",
-          "localizedDescription": "- Mac and iPhone auto-installs: ask for the Xcode sign-in once a day",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.149/Slote-0.0.149.ipa",
-          "size": 29950318,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.158",
-      "versionDate": "2026-12-31",
-      "versionDescription": "- security: \"Sign out\" on the lock screen no longer opens the notes",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.158/Slote-0.0.158.ipa",
-      "size": 30083647,
+      "version": "0.0.159",
+      "versionDate": "2027-01-02",
+      "versionDescription": "- fix(editor): a list button before the first tap no longer swallows the note's first line",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.159/Slote-0.0.159.ipa",
+      "size": 30088126,
       "minOSVersion": "15.0"
     }
   ],
