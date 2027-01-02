@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.162",
+          "buildVersion": "162",
+          "date": "2027-01-02",
+          "localizedDescription": "- A closed note lets go of its memory: three listeners were never taken off",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.162/Slote-0.0.162.ipa",
+          "size": 27105199,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.161",
           "buildVersion": "161",
           "date": "2027-01-02",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.153/Slote-0.0.153.ipa",
           "size": 29979922,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.152",
-          "buildVersion": "152",
-          "date": "2026-12-27",
-          "localizedDescription": "- fix(markdown): a .md file open in Slote is read only once another program has finished saving it",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.152/Slote-0.0.152.ipa",
-          "size": 29976493,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.161",
+      "version": "0.0.162",
       "versionDate": "2027-01-02",
-      "versionDescription": "- Buttons are flat amber with round corners, no chalk in them (the owner, 2 January)\n- Slo as the owner kept him on 2 January, 17:04: softer, and the arm no longer swings on by itself\n- style(chalk): the new files as the build server's format check wants them\n- chore(chalk): the analyzer's remarks that would stop the build server, and the current way-back proof\n- The remarks the build server counts as errors, after the formatting\n- fix(chalk): the longest line of a code block no longer wraps at its end\n- The new files as the build server's format check wants them\n- fix(book): a mark that says nonsense about its word can't stop a drawing; marks beside the words from screen to screen\n- fix(book): a mark beside the words stands where it was drawn, and beside the same words on every screen\n- fix(chalk): one line of a former Slote moves no words under a box of Chalk\n- The four remarks that would stop the build server are gone\n- fix(chalk): who greets Slo is as large below the cards of \"Pick up where you left off\" as in the design\n- wip: a line in a book lies under its word on every screen (marks beside the words still jump, 2 tests red)\n- wip: the first mark says whose words a drawing lies on; a PDF's width before its pages (chalk_store_test and chalk_pdf_width_test are still red, see state.md)\n- fix(sync): an empty drawing that was read is not sent again; a note that waits still waits\n- feat(slo): the greeting as in the design of today: a soft Slo without elbows, smaller, and people who walk better and have no eyes\n- unfinished: Chalk: a page of a PDF goes along only when the finger that chooses words comes near the bar, and not under a finger that rests; before, it also counted the room of the drawing tray, so on a small phone the page ran away and the choice grew; not run yet (78)\n- unfinished: Chalk: a lit marker and lit coloured letters keep their own colour; the sample note of six markers, and the second row of tools over words of a PDF (78)\n- wip: one test with the same hands for 0.0.158 and Chalk; a .slote file keeps alignment and letters (not run yet)\n- Chalk: the size of a note stands under how it was drawn in the three dots, as in the mockup (66); a PDF of one page says 1 of 1 too, and the words of a PDF that isn't here yet have the mockup's letter spacing\n- unfinished: Chalk: orange, purple and pink markers in the writing sheet, by name in the bar, and over chosen words of a PDF and a book (78); analyzed, its tests and scenes have not run yet\n- fix(editor): a list button before the first tap no longer swallows the note's first line\n- Chalk: only as many coloured parts in a piece of code as typing can bear: longer code, from about 165 ordinary lines on, stays plain (77)\n- Import: a book with an empty line in a verse opens, Google Keep notes come once and none from its bin, Evernote 10's ticks stay ticks, Markdown's top lines are no words; Slo's hands on an edge are round (owner, 2 January)\n- \"Your marks\" is called Annotations, in PDFs, books and what is sent (owner, 2 January)\n- Marks instead of the day tell former books and PDF words apart: an import nobody needs\n- The search window stands in the middle where no side panel does\n- What is new names the search field on a wide window, not the phone's bar\n- New note is yellow chalk on wide windows too; undo and redo fade once, not twice\n- A PDF note in a wide window starts below its bar, not under it",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.161/Slote-0.0.161.ipa",
-      "size": 27104675,
+      "versionDescription": "- A closed note lets go of its memory: three listeners were never taken off",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.162/Slote-0.0.162.ipa",
+      "size": 27105199,
       "minOSVersion": "15.0"
     }
   ],
