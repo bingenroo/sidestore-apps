@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.164",
+          "buildVersion": "164",
+          "date": "2027-01-02",
+          "localizedDescription": "- A card under Pick up where you left off has the menu of its note when it is held, and Slo no longer lies at the end of a note",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.164/Slote-0.0.164.ipa",
+          "size": 27103748,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.163",
           "buildVersion": "163",
           "date": "2027-01-02",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.155/Slote-0.0.155.ipa",
           "size": 29987922,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.154",
-          "buildVersion": "154",
-          "date": "2026-12-30",
-          "localizedDescription": "- security: auto-lock also asks for the code after the phone ended Slote",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.154/Slote-0.0.154.ipa",
-          "size": 29980146,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.163",
+      "version": "0.0.164",
       "versionDate": "2027-01-02",
-      "versionDescription": "- A line drawn on a PDF before the new look stays on its page, also when an old width was left in its drawing",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.163/Slote-0.0.163.ipa",
-      "size": 27106100,
+      "versionDescription": "- A card under Pick up where you left off has the menu of its note when it is held, and Slo no longer lies at the end of a note",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.164/Slote-0.0.164.ipa",
+      "size": 27103748,
       "minOSVersion": "15.0"
     }
   ],
