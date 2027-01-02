@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.166",
+          "buildVersion": "166",
+          "date": "2027-01-03",
+          "localizedDescription": "- A locked note that shuts closes its diagram page too, and what was drawn goes into the note\n- The app switcher's picture of a locked note is empty also with a sheet or the page of its versions open over it\n- When a locked note shuts, the page of its versions goes with it: on a phone it stayed over the lock page with the old words, and nobody was asked\n- When a locked note shuts, a sheet over an unlocked one stays: one opened from the hidden notes lost its sheet too; tests in the real editor that no sheet of a locked note lies over its lock page\n- unfinished: a sheet over a locked note goes when the note shuts itself, at the gate that stands before every locked note; five tests of it (not run yet)",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.166/Slote-0.0.166.ipa",
+          "size": 27150745,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.165",
           "buildVersion": "165",
           "date": "2027-01-03",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.157/Slote-0.0.157.ipa",
           "size": 30083808,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.156",
-          "buildVersion": "156",
-          "date": "2026-12-30",
-          "localizedDescription": "- test: two imports nobody needs\n- test(server): the strangers test also runs with 0059, new files formatted\n- fix(paste): many open brackets on one line no longer stall a paste\n- fix(security): a toast without its full stop, and the analyzer clean again\n- fix(auth): the lock and password pages say the same thing in the same words\n- feat(security): the code that approves a new device has eight signs, in two groups of four\n- fix(security): a new recovery key and another device also ask for the owner while a lock is in use\n- unfinished: fix(security): the review's findings on the master password and the locks\n- unfinished: feat(notes): lock or hide a note, and a lock when Slote opens, both off\n- unfinished: feat(notes): a locked note shows no words in lists, search, share, export or to Claude\n- unfinished: feat(settings): settings say master password for an account that has one\n- unfinished: feat(auth): screens to set, change and recover a master password\n- unfinished: feat(auth): sign in and sign up with the derived value\n- unfinished: feat(crypto): master password derivation, key slot and vault session, switch off",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.156/Slote-0.0.156.ipa",
-          "size": 30084138,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.165",
+      "version": "0.0.166",
       "versionDate": "2027-01-03",
-      "versionDescription": "- The iPhone's Reduce Motion now reaches Slote: pages, sheets and drawings stand still\n- The bar moves for a keyboard only, not for a window that is lower than its screen\n- On the way a line fades in a layer of its own, so it is neither built nor painted again\n- The Windows build copies again when Windows holds a file for a moment\n- A version that can't be read never stops a note from being saved\n- A menu open at the caret goes as the writing tools come, and doesn't blink on the way back\n- The last steps of a falling keyboard move the bar and build nothing in the note\n- As the pens come, fewer lines turn in each frame, the nearest first\n- A card counts the pages of a PDF from before the new look as the note does, also when an old width was left in its drawing\n- A sheet or the fan of papers comes over the list and the note without a build of either\n- The open papers fan out without a build of any of them\n- The pens take the words as they stand: no wrapper comes and goes around them\n- The list under the search and the panes no longer follow every step of the keyboard\n- While a note opens or closes, the lines out of sight are left alone\n- In a long note the caret and the pens no longer build every line anew\n- The writing tools come out of the bar in one movement while the keyboard goes, and the keyboard comes back as they close\n- The list under an open note no longer follows every step of the keyboard; a held room for what lies behind a sheet\n- A sheet or a pinch over a long note builds only the line with the caret anew, not all of them\n- unfinished: a message says where it stands only once the bar under it is measured (tests still running)\n- unfinished: Slo steps to a message from where he lies, also when its first place was wrong; his scenes have the room from the start\n- fix(pdf): Undo takes one page away and never one that got a line from another device\n- unfinished: beside undo the page of a PDF takes six points less, as in the design; the scenes of Slo on a message reach the room below\n- fix(pdf): a note shows every page its lines and boxes lie on, also one from before Chalk or a version put back\n- fix(pdf): a page that was pulled up and went back in one go can be scrolled again\n- fix(chalk): a note picked up again waits for the page to be laid out, so Slo at its end stays above the bar\n- feat(slo): a message at the foot never covers Slo at the end of a note: he stands on it, or goes until it is gone\n- An empty page behind a PDF: pull on at its end, or use the button or the menu; Undo takes it away\n- unfinished: pull to sync: the tests of its borders and of one sync for each pull; on Android the list no longer stretches when the finger goes back up\n- unfinished: the added page has the frame of a page of the file, and the note stops where the design does\n- unfinished: a photo on a small paper reaches its right edge; the scenes of sliding use notes without drawings or lists",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.165/Slote-0.0.165.ipa",
-      "size": 27149330,
+      "versionDescription": "- A locked note that shuts closes its diagram page too, and what was drawn goes into the note\n- The app switcher's picture of a locked note is empty also with a sheet or the page of its versions open over it\n- When a locked note shuts, the page of its versions goes with it: on a phone it stayed over the lock page with the old words, and nobody was asked\n- When a locked note shuts, a sheet over an unlocked one stays: one opened from the hidden notes lost its sheet too; tests in the real editor that no sheet of a locked note lies over its lock page\n- unfinished: a sheet over a locked note goes when the note shuts itself, at the gate that stands before every locked note; five tests of it (not run yet)",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.166/Slote-0.0.166.ipa",
+      "size": 27150745,
       "minOSVersion": "15.0"
     }
   ],
