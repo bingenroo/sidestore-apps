@@ -36,6 +36,15 @@
       },
       "versions": [
         {
+          "version": "0.0.163",
+          "buildVersion": "163",
+          "date": "2027-01-02",
+          "localizedDescription": "- A line drawn on a PDF before the new look stays on its page, also when an old width was left in its drawing",
+          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.163/Slote-0.0.163.ipa",
+          "size": 27106100,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.0.162",
           "buildVersion": "162",
           "date": "2027-01-02",
@@ -115,22 +124,13 @@
           "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.154/Slote-0.0.154.ipa",
           "size": 29980146,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.153",
-          "buildVersion": "153",
-          "date": "2026-12-30",
-          "localizedDescription": "- editor: fast Enters no longer copy the words above them",
-          "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.153/Slote-0.0.153.ipa",
-          "size": 29979922,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.0.162",
+      "version": "0.0.163",
       "versionDate": "2027-01-02",
-      "versionDescription": "- A closed note lets go of its memory: three listeners were never taken off",
-      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.162/Slote-0.0.162.ipa",
-      "size": 27105199,
+      "versionDescription": "- A line drawn on a PDF before the new look stays on its page, also when an old width was left in its drawing",
+      "downloadURL": "https://github.com/bingenroo/sidestore-apps/releases/download/slote-v0.0.163/Slote-0.0.163.ipa",
+      "size": 27106100,
       "minOSVersion": "15.0"
     }
   ],
